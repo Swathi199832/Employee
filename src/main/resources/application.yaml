@@ -1,0 +1,10 @@
+server:
+  servlet:
+    context-path: /api/v1
+  port: 8081
+spring:
+  mongodb:
+    uri: mongodb+srv://swathiboddu1702_db_user:O4gJIDRRnYgZ2GvK@cluster0.fpj7ito.mongodb.net/?appName=Cluster0
+    database: Employee-Management
+    username:
+    password:
